@@ -5,7 +5,6 @@ type: software
 authors:
   - family-names: "Nayak Ullal"
     given-names: "Vignesh"
-    affiliation: "Mangalore Institute of Technology & Engineering (MITE), Moodbidri, India"
 version: "1.0.0"
 date-released: "2026-11-14"
 repository-code: "https://github.com/nayakvignesh113-bot/morphe-design"
